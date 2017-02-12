@@ -82,3 +82,12 @@ ________________________________________________________________________________
 | business_type | varchar(20) |	NotNull | 업태 |
 | business_item	| varchar(20) |	NotNull | 종목 |
 
+4. 처리 흐름 설계
+
+```
+URL	                View		Template
+-----------------------------------------------------
+
+/estimate/         -->   index()   -->  index.html
+/estimate/result/  -->	 result()  -->	result.html
+```
